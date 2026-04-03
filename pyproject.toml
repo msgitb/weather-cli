@@ -1,0 +1,11 @@
+[project]
+name = "weather-cli"
+version = "0.1.0"
+description = "A simple CLI tool to display weather information for any city"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.33.1",
+    "rich>=14.3.3",
+    "python-dotenv>=1.0.0",
+]
